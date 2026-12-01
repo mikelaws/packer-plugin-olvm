@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/hashicorp/packer-plugin-sdk/packer"
-	ovirtsdk4 "github.com/ovirt/go-ovirt"
+	ovirtsdk4 "github.com/ovirt/go-ovirt/v4"
 )
 
 // ConnectionWrapper wraps the oVirt connection and provides automatic reconnection
